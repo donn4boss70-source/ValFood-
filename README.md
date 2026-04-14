@@ -1,19 +1,24 @@
-# ValFood-
-Sistema de delivery regional desenvolvido durante o curso de Desenvolvimento Web Mobile. 
+# ValFood -
+
+Regional delivery system developed during the Web and Mobile Development course.
+
 # 🍔 ValFood
 
-O **ValFood** é um projeto acadêmico de delivery focado na experiência do usuário regional. 
+**ValFood** is an academic delivery project focused on the regional user experience.
 
-## 🚀 Status do Projeto
-Em desenvolvimento (Estágio Inicial).
+## 🚀 Project Status
+Under development (Initial Stage).
 
-## 📋 Minhas Responsabilidades (Product Owner)
-Neste projeto, além de codificar, atuei na gestão do produto:
-* **Levantamento de Requisitos:** Definição das funcionalidades principais.
-* **UX Strategy:** Decidi que o usuário pode visualizar preços e lanches antes do cadastro para aumentar a conversão.
-* **Liderança de Equipe:** Organização das tarefas e prazos.
+## 📋 My Responsibilities (Product Owner)
+In this project, in addition to coding, I managed the product:
 
-## 🛠️ Tecnologias que estou praticando:
+* **Requirements Gathering:** Definition of the main functionalities.
+
+* **UX Strategy:** I decided that the user can view prices and sandwiches before registering to increase conversion.
+
+* **Team Leadership:** Organization of tasks and deadlines.
+
+## 🛠️ Technologies I am practicing:
 * HTML5
-* CSS3 (Layout responsivo)
-* Lógica de Programação com JavaScript
+* CSS3 (Responsive Layout)
+* Programming Logic with JavaScript
